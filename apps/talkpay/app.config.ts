@@ -25,6 +25,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   },
   plugins: [
     'expo-router',
+    'expo-localization',
     // Embedded at build time, so text never renders before its font. Families are named in shared/ui/styles tokens.
     [
       'expo-font',

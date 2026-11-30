@@ -1,0 +1,15 @@
+{
+  "SHARED": {
+    "TEST_MODE_BADGE": {
+      "LABEL": "Test mode",
+      "ACCESSIBILITY_LABEL": "Test mode. No real money."
+    },
+    "ERRORS": {
+      "GENERIC_TITLE": "Something went wrong",
+      "GENERIC_BODY": "We couldn't load this screen. Your money is safe and nothing has changed."
+    },
+    "ACTIONS": {
+      "TRY_AGAIN": "Try again"
+    }
+  }
+}
