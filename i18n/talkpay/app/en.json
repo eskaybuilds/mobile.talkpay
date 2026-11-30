@@ -1,0 +1,13 @@
+{
+  "APP": {
+    "HEALTH": {
+      "TITLE": "Health check",
+      "TEXT_CHECKING": "Checking the API…",
+      "TEXT_API_STATUS": "API: {{status}}",
+      "TEXT_DATABASE_STATUS": "Database: {{status}}",
+      "TEXT_STATUS_UNKNOWN": "unknown",
+      "TEXT_HTTP_STATUS": "HTTP {{status}}",
+      "TEXT_NO_RESPONSE": "No response from the API"
+    }
+  }
+}

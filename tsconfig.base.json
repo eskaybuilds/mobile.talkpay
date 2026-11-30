@@ -27,7 +27,8 @@
       "@talkpay/shared/ui/styles": ["./libs/shared/ui/styles/src/index.ts"],
       "@talkpay/shared/ui/ui-kit": ["./libs/shared/ui/ui-kit/src/index.ts"],
       "@talkpay/shared/data-access/query": ["./libs/shared/data-access/query/src/index.ts"],
-      "@talkpay/shared/data-access/api-client": ["./libs/shared/data-access/api-client/src/index.ts"]
+      "@talkpay/shared/data-access/api-client": ["./libs/shared/data-access/api-client/src/index.ts"],
+      "@talkpay/shared/utils/i18n": ["./libs/shared/utils/i18n/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]

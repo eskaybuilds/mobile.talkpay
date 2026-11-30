@@ -1,0 +1,8 @@
+{
+  "name": "shared/utils/i18n",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/shared/utils/i18n/src",
+  "projectType": "library",
+  "tags": ["scope:shared", "type:utils"],
+  "targets": {}
+}

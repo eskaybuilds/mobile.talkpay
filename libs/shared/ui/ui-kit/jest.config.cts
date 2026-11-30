@@ -12,6 +12,7 @@ module.exports = {
   setupFilesAfterEnv: ['<rootDir>/src/test-setup.ts'],
   moduleNameMapper: {
     '[.]svg$': '@nx/expo/plugins/jest/svg-mock',
+    '^i18n/(.*)$': '<rootDir>/../../../../i18n/$1',
   },
   transform: {
     '[.]m?[jt]sx?$': [

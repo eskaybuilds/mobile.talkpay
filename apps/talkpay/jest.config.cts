@@ -11,6 +11,7 @@ module.exports = {
   setupFilesAfterEnv: ['<rootDir>/test-setup.ts'],
   moduleNameMapper: {
     '[.]svg$': '@nx/expo/plugins/jest/svg-mock',
+    '^i18n/(.*)$': '<rootDir>/../../i18n/$1',
   },
   transform: {
     '[.]m?[jt]sx?$': ['babel-jest', { configFile: __dirname + '/.babelrc.js' }],
