@@ -6,6 +6,10 @@
  * OpenAPI spec version: 0.0.1
  */
 
+export * from './apiErrorCode';
+export * from './apiErrorDto';
+export * from './apiErrorDtoDetails';
+export * from './authTokensDto';
 export * from './healthControllerCheck200';
 export * from './healthControllerCheck200Details';
 export * from './healthControllerCheck200Error';
@@ -14,3 +18,10 @@ export * from './healthControllerCheck503';
 export * from './healthControllerCheck503Details';
 export * from './healthControllerCheck503Error';
 export * from './healthControllerCheck503Info';
+export * from './loginDto';
+export * from './refreshDto';
+export * from './registerDto';
+export * from './registrationResponseDto';
+export * from './resendCodeDto';
+export * from './sessionDto';
+export * from './verifyEmailDto';
