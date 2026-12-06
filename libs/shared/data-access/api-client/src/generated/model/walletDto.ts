@@ -14,5 +14,10 @@ export interface WalletDto {
   displayName: string;
   currency: string;
   status: WalletStatus;
+  /**
+     * Kobo as a string of digits (₦5,000.00 is "500000"); the sum of the wallet's ledger lines
+     * @pattern ^\d+$
+     */
+  balanceKobo: string;
   createdAt: string;
 }
