@@ -17,6 +17,8 @@ export default defineConfig({
       schemas: 'src/generated/model',
       client: 'react-query',
       httpClient: 'fetch',
+      // Header params become typed arguments, so a money call can't compile without its Idempotency-Key.
+      headers: true,
       override: {
         mutator: { path: 'src/lib/mutator.ts', name: 'apiFetch' },
         // The mutator throws on non-2xx, so callers get the body itself rather than a { data, status } wrapper.
